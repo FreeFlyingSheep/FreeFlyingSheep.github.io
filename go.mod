@@ -6,4 +6,4 @@ go 1.25
 //     github.com/hugo-toha/toha/v4 => ../toha
 // )
 
-require github.com/hugo-toha/toha/v4 v4.17.1-0.20261121191057-38e11fbb0e9d // indirect
+require github.com/hugo-toha/toha/v4 v4.17.1-0.20261129192423-47c7187dd6e9 // indirect
