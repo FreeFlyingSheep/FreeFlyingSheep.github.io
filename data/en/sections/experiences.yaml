@@ -98,8 +98,8 @@ experiences:
     overview: Jiangsu Lemote Tech Co., Ltd is a company that provides hardware and software products, services, and projects.
   positions:
   - designation: Software Engineer Intern
-    start: Dec 2020
-    end: Jun 2020
+    start: Jun 2020
+    end: Dec 2020
     responsibilities:
     - Contributed to Linux kernel development, addressing stability issues through debugging and patching.
     - Ported OpenStack Nova and Devstack to Fedora MIPS, enabling deployment and validation on MIPS platforms.
