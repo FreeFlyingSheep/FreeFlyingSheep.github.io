@@ -98,8 +98,8 @@ experiences:
     overview: 江苏航天龙梦信息技术有限公司是一家提供硬件和软件产品、服务和项目的公司。
   positions:
   - designation: Software Engineer Intern
-    start: Dec 2020
-    end: Jun 2020
+    start: Jun 2020
+    end: Dec 2020
     responsibilities:
     - 参与 Linux 内核开发，通过调试与补丁修复提升系统稳定性。
     - 将 OpenStack Nova & Devstack 移植到 Fedora MIPS，完成在 MIPS 平台的部署与验证。
